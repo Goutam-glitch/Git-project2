@@ -2,5 +2,6 @@ public class Git{
 	public static void main(String[] args){
 		System.out.println("New Git repository");
 		System.out.println("Poll scm need to be triggered as the code has been updated");
+		System.out.println("Push code update trigger");
 	}
 }
