@@ -4,5 +4,6 @@ public class Git{
 		System.out.println("Poll scm need to be triggered as the code has been updated");
 		System.out.println("Push code update trigger");
 		System.out.println("For pull triggering poll scm");
+		System.out.println("webhook updation push based");
 	}
 }
