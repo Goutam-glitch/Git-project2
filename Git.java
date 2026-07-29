@@ -5,5 +5,6 @@ public class Git{
 		System.out.println("Push code update trigger");
 		System.out.println("For pull triggering poll scm");
 		System.out.println("webhook updation push based");
+		System.out.println("Erro so again running webhook pushbased automation");
 	}
 }
